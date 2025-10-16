@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="./prog2.js" defer></script>
+    <title>Custo cimento</title>
+</head>
+<body>
+    <h1>Cálculo do custo de armazenamento de cimento por m³</h1>
+    <br><hr>
+    <label for="tipo">Selecione o tipo de volume:</label>
+    <select  id="tipo">
+        <option value="retangular" selected>Tipo retângular</option>
+        <option value="silo">Tipo silo</option>
+    </select><br><hr>
+
+    <h2>Tipo retangular</h2>
+    <label for="comprimento">Digite o comprimento</label><br>
+    <input type="text"  id="comprimento" placeholder="comprimento"><br>
+
+    <label for="largura">Digite a largura</label><br>
+    <input type="text"  id="largura" placeholder="largura"><br>
+
+    <label for="alturaRet">Digite a altura</label><br>
+    <input type="text"  id="alturaRet" placeholder="altura do retangulo"><br>
+    <hr>
+
+    <h2>Tipo silo</h2>
+    <label for="raio">Digite a altura</label><br>
+    <input type="text"  id="raio" placeholder="raio"><br>
+
+    <label for="alturaCone">Digite a altura</label><br>
+    <input type="text"  id="alturaCone" placeholder="altura do cone"><br>
+
+    <label for="alturaCil">Digite a altura</label><br>
+    <input type="text"  id="alturaCil" placeholder="altura do cilindro"><br>
+<br>
+
+    <button onclick="principal()">Calcular</button>
+    <div id="resposta"></div>
+</body>
+</html>

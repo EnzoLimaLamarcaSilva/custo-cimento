@@ -1,0 +1,22 @@
+body{
+    background: linear-gradient(to right, rgb(2, 95, 2), rgb(2, 63, 2), rgb(9, 9, 131), rgb(10, 10, 211));
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.4rem;
+    text-align: center;
+    font-weight: bold;
+}
+button,input,select{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.25rem;
+    padding: 2px 4px;
+    color: rgb(39, 206, 192);
+    text-align: center;
+    border-radius: 1rem;
+    font-weight: bold;
+}
+input::placeholder{
+    color: rgb(39, 206, 192);
+    text-align: center;
+}
